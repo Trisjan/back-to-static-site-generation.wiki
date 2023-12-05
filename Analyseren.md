@@ -30,7 +30,7 @@ Deze opdracht is done als:
 
 # Network test
 ## Before
-
+<img src="https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/2057c3fd-a26a-49e8-aff4-490243733ec4">
 
 ## SSG
-![image](https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/7091008c-8085-40bb-8075-658422784735)
+<img src="https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/7091008c-8085-40bb-8075-658422784735">
