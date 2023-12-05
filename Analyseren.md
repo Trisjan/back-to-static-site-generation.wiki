@@ -33,4 +33,4 @@ Deze opdracht is done als:
 <img src="https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/2057c3fd-a26a-49e8-aff4-490243733ec4">
 
 ## SSG
-<img src="https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/7091008c-8085-40bb-8075-658422784735">
+<img src="https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/f430776c-c997-4dff-9b21-cb053bef2808">
