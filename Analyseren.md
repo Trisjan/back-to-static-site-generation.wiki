@@ -18,6 +18,10 @@ Deze opdracht gaat over de DLC fases Analyseren, Bouwen en Integreren
 
 ## Teamafspraken
 Als team zullen we de volgende regels opstellen om zo focus te leggen op een goed product realiseren:
+- 
+- 
+- 
+- 
 
 
 # Definition of Done
