@@ -16,6 +16,10 @@ Tijdens deze leertaak gaan we dieper duiken in de deployment technieken. We zull
 ## Werkwijze
 Deze opdracht gaat over de DLC fases Analyseren, Bouwen en Integreren
 
+## Teamafspraken
+Als team zullen we de volgende regels opstellen om zo focus te leggen op een goed product realiseren:
+
+
 # Definition of Done
 Deze opdracht is done als:
 - [ ] jouw code een statische website ‌build;
