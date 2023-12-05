@@ -13,6 +13,9 @@ Een static site generator is dus een techniek die gebruikt wordt waardoor html c
 
 Tijdens deze leertaak gaan we dieper duiken in de deployment technieken. We zullen moeten kijken wat van belang is op onze website en waarom static site generation (SSG) beter is dan server-side rendering (SSR). Dit gaan we dan ook bespreekbaar maken en beslissen wat we gaan gebruiken.
 
+## Werkwijze
+Deze opdracht gaat over de DLC fases Analyseren, Bouwen en Integreren
+
 # Definition of Done
 Deze opdracht is done als:
 - [ ] jouw code een statische website ‌build;
