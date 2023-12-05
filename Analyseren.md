@@ -27,3 +27,10 @@ Deze opdracht is done als:
 - [ ] je het verschil in respons tijd en het het verschil in kilobytes gedocumenteerd hebt in je wiki.
 - [ ] (optioneel) jouw code automatisch opnieuw gebuild wordt en gepubliceerd wordt naar de live site bij een push naar GitHub of na een update van de content(continuous deployment);
  maak een keuze voor de deployment van jouw site en onderbouw in je wiki waarom dit de beste optie is
+
+# Network test
+## Before
+
+
+## SSG
+![image](https://github.com/Trisjan/back-to-static-site-generation/assets/74552944/7091008c-8085-40bb-8075-658422784735)
